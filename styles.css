@@ -1,0 +1,15 @@
+.fila {
+      display: flex;
+      gap: 20px; /* Espacio entre columnas */
+    }
+
+.columna {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+textarea {
+      margin-top: 10px;
+      width: 150px;
+      height: 80px;
+    }
