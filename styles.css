@@ -1,15 +1,19 @@
 .fila {
-      display: flex;
-      gap: 20px; /* Espacio entre columnas */
-    }
+  display: flex;
+  gap: 40px; /* Espacio entre columnas */
+  flex-wrap: nowrap; /* evita que salte a la siguiente línea */
+}
 
 .columna {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
 textarea {
       margin-top: 10px;
       width: 150px;
       height: 80px;
+    }
+body {
+      margin: 5%;
     }
