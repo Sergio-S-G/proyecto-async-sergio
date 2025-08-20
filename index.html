@@ -9,17 +9,20 @@
 </head>
 <body>
     <h2>Datos del alumno</h2>
-    <form>
+    <form id="formularioalumnos">
         <div class="fila">
             <div class="columna">
                 <p id="parrafoNombre">Nombre</p>
-                <textarea name="nombre" id="nombre" cols="8" rows="1"></textarea>
+                <input type="text" class="textoinput" name="nombre" id="nombre" cols="8" rows="1"></input>
             </div>
             <div class="columna">
-                <p id="parrafoApellido">Apellidos</p>
-                <textarea name="apellidos" id="apellidos" cols="8" rows="1"></textarea>
+                <p id="parrafoedad">Edad</p>
+                <input type="text" class="textoinput" name="edad" id="edad" cols="8" rows="1"></text>
             </div>
         </div>
+        <br>
+        <button type="submit" onclick="crearalumno(document.getElementById('nombre').value , document.getElementById('edad').value)">Enviar</button>
     </form>
+    <button onclick="alumno1.saludar()">Hola</button>
 </body>
 </html>

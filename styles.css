@@ -9,11 +9,9 @@
   flex-direction: column;
   align-items: center;
 }
-textarea {
-      margin-top: 10px;
-      width: 150px;
-      height: 80px;
-    }
+.textoinput {
+  margin-top: 10px;
+}
 body {
-      margin: 5%;
-    }
+  margin: 5%;
+}

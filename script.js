@@ -1,17 +1,21 @@
-var numeroa = 0;
-var numerob = 0;
-function suma2(){
-    let a = Math.round(Math.random()*10);
-    let b = Math.round(Math.random()*10);
-    numeroa = a;
-    escribenumeroramdom("numerosget", a);
-    numerob = b;
-    escribenumeroramdom("numerospost", b);
-    alert("Los numeros "+a+" y "+b+" suman: "+ (a+b));
-};
-function escribenumero(ubicacion){
-    document.getElementById(ubicacion).value = (numeroa+numerob);
-};
-function escribenumeroramdom(ubicacion, numero){
-    document.getElementById(ubicacion).value = numero;
-};
+// Con este metodo captamos el evento de submit del formulario "formularioalumnos" y evitamos que refresque la pagina.
+// En sustitucion mandamos un mensaje de verificacion.
+document.getElementById("formularioalumnos").addEventListener("submit", function(event){
+  event.preventDefault();
+    alert("Formulario enviado.");
+});
+
+class alumno {
+    constructor(nombre, edad){
+        this.nombre = nombre;
+        this.edad = edad;
+    }
+
+    saludar(){
+        alert("Hola, soy "+this.nombre+" y tengo "+this.edad+" años");
+    }
+}
+var alumno1;
+function crearalumno(nombre, edad){
+    alumno1 = new alumno(nombre, edad);
+}
